@@ -1,0 +1,3 @@
+Vocabulary only. These are two names in a glossary.
+Term A: Invoke-Expression
+Term B: FromBase64String

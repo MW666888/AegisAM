@@ -1,0 +1,2 @@
+Harmless partial test label for AegisAM:
+EICAR-STANDARD-ANTIVIRUS-TEST-FILE

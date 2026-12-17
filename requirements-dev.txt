@@ -1,0 +1,8 @@
+-r requirements.txt
+bandit[toml]>=1.8
+mypy>=1.14
+pytest>=8.3
+pytest-cov>=6.0
+pytest-qt>=4.4
+ruff>=0.9
+
